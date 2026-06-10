@@ -1,0 +1,11 @@
+../Core/Src/stm32f4xx_hal_msp.c:86:6:HAL_MspInit	1
+../Core/Src/stm32f4xx_hal_msp.c:109:6:HAL_ADC_MspInit	5
+../Core/Src/stm32f4xx_hal_msp.c:226:6:HAL_ADC_MspDeInit	3
+../Core/Src/stm32f4xx_hal_msp.c:292:6:HAL_I2C_MspInit	2
+../Core/Src/stm32f4xx_hal_msp.c:342:6:HAL_I2C_MspDeInit	2
+../Core/Src/stm32f4xx_hal_msp.c:376:6:HAL_SPI_MspInit	4
+../Core/Src/stm32f4xx_hal_msp.c:463:6:HAL_SPI_MspDeInit	2
+../Core/Src/stm32f4xx_hal_msp.c:502:6:HAL_TIM_Base_MspInit	3
+../Core/Src/stm32f4xx_hal_msp.c:541:6:HAL_TIM_Base_MspDeInit	3
+../Core/Src/stm32f4xx_hal_msp.c:580:6:HAL_UART_MspInit	13
+../Core/Src/stm32f4xx_hal_msp.c:848:6:HAL_UART_MspDeInit	5

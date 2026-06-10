@@ -1,0 +1,2 @@
+../Core/Src/DS1307.c:32:9:BCD2DEC	1
+../Core/Src/DS1307.c:33:9:DEC2BCD	1

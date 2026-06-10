@@ -1,0 +1,2 @@
+../Core/Src/MAIN_PROJECT.c:47:6:WDOG_RELOAD	4	static
+../Core/Src/MAIN_PROJECT.c:746:6:loop	8	static

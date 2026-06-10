@@ -1,0 +1,13 @@
+../Core/Src/HMI_COPY.c:39:6:xMB_TO_TOUCH	1
+../Core/Src/HMI_COPY.c:69:6:xTOUCH_TO_MB	1
+../Core/Src/HMI_COPY.c:101:6:xMB_TO_SCREEN	1
+../Core/Src/HMI_COPY.c:133:6:xIcon_Define_On_HMI_location	46
+../Core/Src/HMI_COPY.c:373:5:xMB_ToTuchPad_TimerConversion	2
+../Core/Src/HMI_COPY.c:388:5:xMB_ToScreen_TimerConversion	1
+../Core/Src/HMI_COPY.c:404:5:xTuchPadToMB_TimerConversion	2
+../Core/Src/HMI_COPY.c:415:6:HMI_READ_WRITE	79
+../Core/Src/HMI_COPY.c:701:6:HMI_Display	21
+../Core/Src/HMI_COPY.c:786:6:HMI_Adjusment	10
+../Core/Src/HMI_COPY.c:815:6:read_hmi_return_key_function	3
+../Core/Src/HMI_COPY.c:841:6:HMI_return_key_write_function	11
+../Core/Src/HMI_COPY.c:916:6:Modbus_data_sample	1

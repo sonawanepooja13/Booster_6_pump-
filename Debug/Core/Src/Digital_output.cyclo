@@ -1,0 +1,3 @@
+../Core/Src/Digital_output.c:14:6:relay_control	10
+../Core/Src/Digital_output.c:44:6:Relay_default_set	1
+../Core/Src/Digital_output.c:49:6:Relay_default_reset	1

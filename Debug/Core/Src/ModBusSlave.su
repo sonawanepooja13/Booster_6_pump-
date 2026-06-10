@@ -1,0 +1,13 @@
+../Core/Src/ModBusSlave.c:30:6:Transmission_control_On	16	static
+../Core/Src/ModBusSlave.c:37:6:Transmission_control_Off	16	static
+../Core/Src/ModBusSlave.c:78:6:Modbus_data	4	static
+../Core/Src/ModBusSlave.c:102:15:readCoilsSlave	16	static
+../Core/Src/ModBusSlave.c:159:15:readDiscreteInputsSlave	16	static
+../Core/Src/ModBusSlave.c:211:15:readHoldingRegistersSlave	296	static
+../Core/Src/ModBusSlave.c:293:15:readInputRegistersSlave	16	static
+../Core/Src/ModBusSlave.c:371:15:writeSingleRegisterSlave	40	static
+../Core/Src/ModBusSlave.c:447:15:writeMultipleRegistersSlave	40	static
+../Core/Src/ModBusSlave.c:590:6:modbus1_converterSlave	24	static
+../Core/Src/ModBusSlave.c:633:6:modbus2_converterSlave	24	static
+../Core/Src/ModBusSlave.c:671:6:modbus3_converterSlave	24	static
+../Core/Src/ModBusSlave.c:709:6:modbus4_converterSlave	24	static
