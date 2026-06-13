@@ -1,0 +1,2 @@
+../Core/Src/FaultDetection.c:233:6:all_motor_off_by_power_fale	1
+../Core/Src/FaultDetection.c:237:6:power_fault	10

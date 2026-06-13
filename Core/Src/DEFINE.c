@@ -1,0 +1,21 @@
+
+
+#include "main.h"
+#include "Digital_Input.h"
+#include "ModBusSlave.h"
+#include "ModBusMaster.h"
+//#include "Voltage&Current.h"
+//#include "Standard.h"
+//#include"FaultDetection.h"
+//#include "Sequence.h"
+#include"Digital_Input.h"
+//#include "MotorOnOff.h"
+#include <stdio.h>
+//#include "FLASH_SECTOR_F4.h"
+#include "variable.h"
+//#include "MAIN_PROJECT.h"
+//#include "RealTime.h"
+//#include "Analog_IO.h"
+//#include "AUTOSET.h"
+#include "DEFINE.h"
+//#include "DATA.h"

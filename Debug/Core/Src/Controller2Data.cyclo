@@ -1,0 +1,3 @@
+../Core/Src/Controller2Data.c:26:14:crc16SPI	4
+../Core/Src/Controller2Data.c:53:6:received_data_from_controller2	3
+../Core/Src/Controller2Data.c:137:6:send_data_to_controller2	1

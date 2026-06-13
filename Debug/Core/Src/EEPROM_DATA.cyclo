@@ -1,0 +1,4 @@
+../Core/Src/EEPROM_DATA.c:18:6:Startup	141
+../Core/Src/EEPROM_DATA.c:461:6:Setting_init_data	1
+../Core/Src/EEPROM_DATA.c:607:6:SettingArrayReadFunction	1
+../Core/Src/EEPROM_DATA.c:876:6:SettingArrayWriteFunction	93

@@ -1,0 +1,4 @@
+../Core/Src/setting_data.c:25:6:Read_eeprom_setting	1
+../Core/Src/setting_data.c:31:6:Write_eeprom_setting	2
+../Core/Src/setting_data.c:40:6:init_eeprom_setting	1
+../Core/Src/setting_data.c:48:6:fix_default_value	1

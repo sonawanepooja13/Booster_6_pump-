@@ -1,0 +1,3 @@
+../Core/Src/RTC.c:39:6:Setting_check	1
+../Core/Src/RTC.c:295:15:Relay_on_off_status_using_timer	1
+../Core/Src/RTC.c:332:6:time_base_pump_on_off	1

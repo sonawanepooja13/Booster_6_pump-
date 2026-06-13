@@ -1,0 +1,14 @@
+../Core/Src/function.c:47:6:BMS_AUTO_MODE	1
+../Core/Src/function.c:51:7:Main_init	1
+../Core/Src/function.c:55:6:polling	2
+../Core/Src/function.c:77:6:Second_function	1
+../Core/Src/function.c:104:6:Minutes_function	1
+../Core/Src/function.c:151:6:Hr_function	1
+../Core/Src/function.c:156:6:function1	1
+../Core/Src/function.c:175:6:function2	1
+../Core/Src/function.c:184:6:function3	1
+../Core/Src/function.c:190:6:function4	1
+../Core/Src/function.c:195:6:function5	1
+../Core/Src/function.c:200:6:function6	1
+../Core/Src/function.c:206:6:function7	1
+../Core/Src/function.c:211:6:function8	1

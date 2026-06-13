@@ -1,0 +1,3 @@
+../Core/Src/Motor_Control.c:29:6:All_Relays_Reset	1
+../Core/Src/Motor_Control.c:35:6:Rotation_Relay_Task	1
+../Core/Src/Motor_Control.c:64:6:Actuator_Rotation_Control_Generic	1

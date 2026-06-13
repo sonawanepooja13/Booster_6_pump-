@@ -1,0 +1,2 @@
+../Core/Src/FaultCorrection.c:25:6:all_motor_on_by_power_fale	4	static
+../Core/Src/FaultCorrection.c:43:6:power_check	8	static

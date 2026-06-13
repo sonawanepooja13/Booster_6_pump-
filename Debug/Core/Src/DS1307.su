@@ -1,0 +1,2 @@
+../Core/Src/DS1307.c:32:9:BCD2DEC	16	static
+../Core/Src/DS1307.c:33:9:DEC2BCD	16	static

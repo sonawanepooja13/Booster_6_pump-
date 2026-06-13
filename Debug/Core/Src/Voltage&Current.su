@@ -1,0 +1,7 @@
+../Core/Src/Voltage&Current.c:60:14:Voltage_RMS	32	static
+../Core/Src/Voltage&Current.c:79:6:ALL_CT_Voltage_RMS	56	static
+../Core/Src/Voltage&Current.c:152:6:RYB_Voltage_RMS	56	static
+../Core/Src/Voltage&Current.c:235:14:FrequencyFromZeroCross	16	static
+../Core/Src/Voltage&Current.c:251:7:PhaseAngle	16	static
+../Core/Src/Voltage&Current.c:256:6:read_adc_value	8	static
+../Core/Src/Voltage&Current.c:294:6:VoltageAndCurrent_parameter_calculator	8	static
